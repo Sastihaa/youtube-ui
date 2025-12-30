@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>YouTube Clone</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #fff;
+}
+
+/* TOP BAR */
+.top {
+    height: 60px;
+    background: #181818;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* YOUTUBE LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: red;
+}
+
+.logo span {
+    font-size: 26px;
+    margin-right: 6px;
+    color: red;
+}
+
+/* MAIN */
+.main {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 70px;
+    background: #181818;
+    height: calc(100vh - 60px);
+    text-align: center;
+    padding-top: 10px;
+}
+
+.sidebar div {
+    padding: 14px 0;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.sidebar div:hover {
+    background: #303030;
+}
+
+/* CONTENT SCROLL AREA */
+.content {
+    flex: 1;
+    height: calc(100vh - 60px);
+    overflow-y: auto;
+    padding: 15px;
+}
+
+/* CATEGORY BAR */
+.categories {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.categories div {
+    background: #303030;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* VIDEO GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* VIDEO CARD */
+.card {
+    background: #202020;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.info {
+    padding: 12px;
+}
+
+.title {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.channel {
+    font-size: 13px;
+    color: #aaa;
+}
+
+.meta {
+    font-size: 12px;
+    color: #777;
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top">
+    <div class="logo"><span>▶</span>YouTube</div>
+</div>
+
+<div class="main">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div>🏠</div>
+        <div>🔥</div>
+        <div>📺</div>
+        <div>🎵</div>
+        <div>📚</div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <!-- CATEGORY BAR -->
+        <div class="categories">
+            <div>All</div>
+            <div>Music</div>
+            <div>Gaming</div>
+            <div>Tech</div>
+            <div>Live</div>
+        </div>
+
+        <!-- VIDEO GRID -->
+        <div class="grid">
+
+            <!-- ROW 1 -->
+            <div class="card"><img src="v1.jpg"><div class="info"><div class="title">Tech Review</div><div class="channel">Tech World</div><div class="meta">1.2M views • 2 days ago</div></div></div>
+            <div class="card"><img src="v2.jpg"><div class="info"><div class="title">Music Mix</div><div class="channel">Music Hub</div><div class="meta">900K views • 1 week ago</div></div></div>
+            <div class="card"><img src="v3.jpg"><div class="info"><div class="title">Gaming Play</div><div class="channel">Game Zone</div><div class="meta">2M views • 3 days ago</div></div></div>
+
+            <!-- ROW 2 -->
+            <div class="card"><img src="v4.jpg"><div class="info"><div class="title">Live Coding</div><div class="channel">Dev Studio</div><div class="meta">450K views • 5 days ago</div></div></div>
+            <div class="card"><img src="v5.jpg"><div class="info"><div class="title">AI Explained</div><div class="channel">Future Tech</div><div class="meta">3.4M views • 1 day ago</div></div></div>
+            <div class="card"><img src="v6.jpg"><div class="info"><div class="title">Travel Vlog</div><div class="channel">Explorer</div><div class="meta">760K views • 6 days ago</div></div></div>
+
+            <!-- ROW 3 -->
+            <div class="card"><img src="v7.jpg"><div class="info"><div class="title">Street Food Vlog</div><div class="channel">Foodie Life</div><div class="meta">820K views • 4 days ago</div></div></div>
+            <div class="card"><img src="v8.jpg"><div class="info"><div class="title">Morning Yoga Routine</div><div class="channel">Healthy Living</div><div class="meta">1.1M views • 1 week ago</div></div></div>
+            <div class="card"><img src="v9.jpg"><div class="info"><div class="title">iPhone Camera Tips</div><div class="channel">Tech Guru</div><div class="meta">650K views • 2 days ago</div></div></div>
+
+            <!-- ROW 4 -->
+            <div class="card"><img src="v10.jpg"><div class="info"><div class="title">Top 10 Travel Places</div><div class="channel">Travel World</div><div class="meta">2.3M views • 3 weeks ago</div></div></div>
+            <div class="card"><img src="v11.jpg"><div class="info"><div class="title">Beginner Coding Tutorial</div><div class="channel">Code Academy</div><div class="meta">980K views • 5 days ago</div></div></div>
+            <div class="card"><img src="v12.jpg"><div class="info"><div class="title">Relaxing Music Mix</div><div class="channel">Peace Sounds</div><div class="meta">4.5M views • 1 month ago</div></div></div>
+
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
